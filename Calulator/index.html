@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 id="h1"> Calculator</h1>
+<div class="calculator">
+    <input type="text" name="" id="Display" style="overflow: none;">
+    <div class="button-container">
+    <button class="btn" onclick="addToDisplay(7)">7</button>
+    <button class="btn"onclick="addToDisplay(8)">8</button>
+    <button class="btn"onclick="addToDisplay(9)">9</button>
+    <button class="btn"onclick="addToDisplay('-')">-</button>
+    <button class="btn"onclick="addToDisplay(4)">4</button>
+    <button class="btn"onclick="addToDisplay(5)">5</button>
+    <button class="btn"onclick="addToDisplay(6)">6</button>
+    <button class="btn"onclick="addToDisplay('+')">+</button>
+    <button class="btn"onclick="addToDisplay(1)">1</button>
+    <button class="btn"onclick="addToDisplay(2)">2</button>
+    <button class="btn"onclick="addToDisplay(3)">3</button>
+    <button class="btn"onclick="addToDisplay('/')">/</button>
+    <button class="btn"onclick="addToDisplay(0)">0</button>
+    <button class="btn"onclick="addToDisplay('.')">.</button>
+    <button class="btn"onclick="Eval('=')">=</button>
+    <button class="btn"onclick="clear1('c')">c</button>
+    </div>
+    <script > 
+        const inp=document.getElementById("Display");
+        function addToDisplay(input){
+            inp.value+=input;
+        }
+        function Eval(input){
+         inp.value=eval(inp.value);
+        }
+        function clear1(){
+            inp.value="";
+        }
+    </script>
+</div>
+    
+</body>
+</html>
